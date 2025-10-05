@@ -1,0 +1,44 @@
+img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+p {
+    width: 400px;
+}
+
+body {
+    background: #E2E2E2;
+
+    font-family: Arial;
+
+}
+
+.container {
+    width: 1200px;
+    background: #fff;
+    padding: 20px 150px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+.btn{
+    background: #b80eeb;
+    padding: 8px 20px;
+    color: rgb(248, 248, 248);
+    text-decoration: none;
+    border-radius: 5px;
+
+} 
+
+.btn:hover {
+    background: rgb(167, 0, 255);
+}
+
+.menu__link{
+    color:#585858;
+text-decoration:none;
+background:#868686;
+
+}
+
+
